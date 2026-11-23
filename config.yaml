@@ -222,7 +222,7 @@ keybindings:
   - commands: ['focus --direction up']
     bindings: ['alt+k', 'alt+up']
   - commands: ['focus --direction down']
-    bindings: ['alt+j', 'alt+down']
+    bindings: ['alt+down']
 
   # Move focused window in a given direction.
   - commands: ['move --direction left']
@@ -232,7 +232,7 @@ keybindings:
   - commands: ['move --direction up']
     bindings: ['alt+shift+k', 'alt+shift+up']
   - commands: ['move --direction down']
-    bindings: ['alt+shift+j', 'alt+shift+down']
+    bindings: ['alt+shift+down']
 
   # Resize focused window by a percentage or pixel amount.
   - commands: ['resize --width -2%']

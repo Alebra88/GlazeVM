@@ -139,17 +139,30 @@ window_behavior:
 # ================================================================
 # WORKSPACES
 # Virtual desktop definitions (1-9)
+# Dual monitor setup: 1-5 på første skærm, 6-9 på anden skærm
 # ================================================================
 workspaces:
+  # Første monitor (venstre/primær)
   - name: '1'
+    bind_to_monitor: 1
   - name: '2'
+    bind_to_monitor: 1
   - name: '3'
+    bind_to_monitor: 1
   - name: '4'
+    bind_to_monitor: 1
   - name: '5'
+    bind_to_monitor: 1
+
+  # Anden monitor (højre/sekundær)
   - name: '6'
+    bind_to_monitor: 2
   - name: '7'
+    bind_to_monitor: 2
   - name: '8'
+    bind_to_monitor: 2
   - name: '9'
+    bind_to_monitor: 2
 
 # ================================================================
 # WINDOW RULES

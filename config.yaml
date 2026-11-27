@@ -1,4 +1,14 @@
 # ================================================================
+# GLAZEWM CONFIGURATION - DUAL MONITOR SETUP
+#
+# Workspace fordeling:
+#   - Workspace 1-5: Monitor 1 (venstre/primær)
+#   - Workspace 6-9: Monitor 2 (højre/sekundær)
+#
+# Windows placering: C:\Users\alexander.brandt\.glzr\glazewm\config.yaml
+# ================================================================
+
+# ================================================================
 # GENERAL SETTINGS
 # Core window manager behavior and lifecycle commands
 # ================================================================

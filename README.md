@@ -123,11 +123,14 @@ This configuration is designed to be easily customizable. See [CUSTOMIZATION.md]
 
 ```
 .
-├── config.yaml          # Main GlazeWM configuration file
-├── README.md            # This file
-├── KEYBINDINGS.md       # Complete keybinding reference
-└── CUSTOMIZATION.md     # Customization guide
+├── config.yaml               # Main GlazeWM configuration file (DUAL MONITOR)
+├── config-dual-monitor.yaml  # Dual monitor setup (workspace 1-5 → monitor 1, 6-9 → monitor 2)
+├── README.md                 # This file
+├── KEYBINDINGS.md            # Complete keybinding reference
+└── CUSTOMIZATION.md          # Customization guide
 ```
+
+**Current Setup:** Dual monitor configuration (workspaces 1-5 on monitor 1, workspaces 6-9 on monitor 2)
 
 ## Integrated Tools
 

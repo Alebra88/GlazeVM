@@ -1,0 +1,191 @@
+/* ================================================================
+   YASB STYLES - DUAL MONITOR SETUP
+   Styling for GlazeWM workspace widget with monitor spacing
+   ================================================================ */
+
+/* ================================================================
+   WORKSPACE WIDGET - DUAL MONITOR SPACING
+   ================================================================ */
+
+/* Container for all workspaces */
+.workspace-widget {
+    display: flex;
+    align-items: center;
+    gap: 4px;  /* Normal spacing mellem workspaces */
+}
+
+/* Individual workspace styling */
+.workspace-widget .workspace {
+    padding: 4px 10px;
+    margin: 0 2px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+/* ================================================================
+   MONITOR SEPARATOR - MELLEMRUM MELLEM SKÆRME
+   Dette tilføjer stort mellemrum efter workspace 5 (mellem monitor 1 og 2)
+   ================================================================ */
+
+/* Stort mellemrum efter workspace 5 (grænse mellem monitor 1 og 2) */
+.workspace-widget .workspace:nth-child(5) {
+    margin-right: 24px !important;  /* STORT mellemrum efter workspace 5 */
+}
+
+/* Visuel separator linje mellem monitors (valgfri) */
+.workspace-widget .workspace:nth-child(5)::after {
+    content: "";
+    position: absolute;
+    right: -14px;  /* Halvdelen af margin-right */
+    top: 50%;
+    transform: translateY(-50%);
+    height: 60%;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 1px;
+}
+
+/* ================================================================
+   WORKSPACE STATES
+   ================================================================ */
+
+/* Active workspace (nuværende workspace) */
+.workspace-widget .workspace.active {
+    background: rgba(142, 174, 232, 0.3);
+    border: 1px solid rgba(142, 174, 232, 0.5);
+}
+
+/* Focused workspace */
+.workspace-widget .workspace.focused {
+    background: rgba(142, 174, 232, 0.5);
+    border: 1px solid rgba(142, 174, 232, 0.8);
+}
+
+/* Workspace with windows */
+.workspace-widget .workspace.occupied {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Hover effect */
+.workspace-widget .workspace:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.05);
+}
+
+/* ================================================================
+   MONITOR-SPECIFIC STYLING (Valgfri)
+   Forskellige farver for hver monitor
+   ================================================================ */
+
+/* Monitor 1 workspaces (1-5) - Blå tone */
+.workspace-widget .workspace:nth-child(-n+5) {
+    border-bottom: 2px solid rgba(142, 174, 232, 0.4);
+}
+
+/* Monitor 2 workspaces (6-9) - Grøn tone */
+.workspace-widget .workspace:nth-child(n+6) {
+    border-bottom: 2px solid rgba(166, 227, 161, 0.4);
+}
+
+/* ================================================================
+   ACTIVE WINDOW WIDGET
+   ================================================================ */
+
+.active-window-widget {
+    padding: 4px 12px;
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ================================================================
+   SYSTEM TRAY
+   ================================================================ */
+
+.system-tray {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ================================================================
+   SEPARATOR WIDGET
+   ================================================================ */
+
+.separator-widget {
+    opacity: 0.3;
+    padding: 0 8px;
+}
+
+/* ================================================================
+   RESPONSIVE - Juster mellemrum baseret på bar højde
+   ================================================================ */
+
+/* For mindre bars (height < 30px) */
+@media (max-height: 30px) {
+    .workspace-widget .workspace:nth-child(5) {
+        margin-right: 16px !important;
+    }
+
+    .workspace-widget .workspace:nth-child(5)::after {
+        right: -10px;
+    }
+}
+
+/* For større bars (height > 30px) */
+@media (min-height: 30px) {
+    .workspace-widget .workspace:nth-child(5) {
+        margin-right: 32px !important;
+    }
+
+    .workspace-widget .workspace:nth-child(5)::after {
+        right: -18px;
+        height: 70%;
+    }
+}
+
+/* ================================================================
+   ALTERNATIVE STYLING (Udkommenter hvis du vil bruge)
+   ================================================================ */
+
+/* Alternativ 1: Box omkring hver monitor gruppe
+.workspace-widget .workspace:nth-child(-n+5) {
+    background: rgba(142, 174, 232, 0.05);
+    border-radius: 8px 0 0 8px;
+}
+
+.workspace-widget .workspace:nth-child(5) {
+    border-radius: 0 8px 8px 0;
+}
+
+.workspace-widget .workspace:nth-child(6) {
+    border-radius: 8px 0 0 8px;
+}
+
+.workspace-widget .workspace:nth-child(9) {
+    border-radius: 0 8px 8px 0;
+}
+*/
+
+/* Alternativ 2: Gradient bag workspace grupper
+.workspace-widget::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 45%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(142, 174, 232, 0.1), transparent);
+    pointer-events: none;
+}
+
+.workspace-widget::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    width: 45%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(166, 227, 161, 0.1));
+    pointer-events: none;
+}
+*/
